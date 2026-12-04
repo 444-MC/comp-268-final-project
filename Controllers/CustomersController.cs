@@ -1,5 +1,4 @@
-﻿using Microsoft.AspNetCore.Http;
-using Microsoft.AspNetCore.Mvc;
+﻿using Microsoft.AspNetCore.Mvc;
 using WWI.WebAPI.Services.Interfaces;
 
 namespace WWI.WebAPI.Controllers
@@ -15,6 +14,13 @@ namespace WWI.WebAPI.Controllers
         {
             _customerService = service;
             _logger = logger;
+        }
+
+        //get all customers
+        [HttpGet]
+        public async Task<IActionResult> GetAll()
+        {
+            return Ok(200);
         }
     }
 }
