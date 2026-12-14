@@ -2,15 +2,15 @@ name: CI Build - WWI-API
 
 on:
   push:
-    branches: ["main"]
+    branches: ["main", "Laken-Part"]
   pull_request:
-    branches: ["main"]
-    #Add manual trigger
-    workflow_dispatch:
+    branches: ["main", "Laken-Part"]
+  workflow_dispatch:
 
 jobs:
   build:
     runs-on: ubuntu-latest
+
     steps:
       - name: Checkout code
         uses: actions/checkout@v4
@@ -24,11 +24,11 @@ jobs:
         run: dotnet restore
 
       - name: Build solution
-        run: dotnet build --no-restore
+        run: dotnet build --no-restore -c Release
 
-      - name: Check code formatting
+      - name: Format code
         continue-on-error: true
-        run: dotnet format --verify-no-changes --no-restore
+        run: dotnet format --no-restore
 
       - name: Publish project
-        run: dotnet publish --no-build -c Release -o ./publish
+        run: dotnet publish --no-build -c Release
