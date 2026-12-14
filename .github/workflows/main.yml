@@ -2,9 +2,9 @@ name: CI Build - WWI-API
 
 on:
   push:
-    branches: ["main"]
+    branches: ["main", "Laken-Part"]
   pull_request:
-    branches: ["main"]
+    branches: ["main", "Laken-Part"]
   workflow_dispatch:
 
 jobs:
