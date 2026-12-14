@@ -1,7 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-
-namespace WWI.WebAPI.Models;
+﻿namespace WWI.WebAPI.Models;
 
 public partial class Order
 {
