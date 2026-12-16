@@ -1,9 +1,10 @@
 ﻿using System.ComponentModel.DataAnnotations;
+
 namespace WWI.WebAPI.Data.DTOs
 {
     public class UpdateCustomerProfileDto
     {
-    [MaxLength(20)]
+        [MaxLength(20)]
         public string? PhoneNumber { get; set; }
 
         [MaxLength(20)]

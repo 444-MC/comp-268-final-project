@@ -1,7 +1,7 @@
-﻿using WWI.WebAPI.Repositories.Interfaces;
-using WWI.WebAPI.Services.Interfaces;
-using WWI.WebAPI.Data.DTOs;
+﻿using WWI.WebAPI.Data.DTOs;
 using WWI.WebAPI.Models;
+using WWI.WebAPI.Repositories.Interfaces;
+using WWI.WebAPI.Services.Interfaces;
 
 namespace WWI.WebAPI.Services
 {
